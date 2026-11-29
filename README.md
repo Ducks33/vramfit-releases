@@ -13,8 +13,11 @@ Measured on an RTX 4090 (24 GB) with a Ryzen 7 7700X and 64 GB of RAM: gpt-oss-1
 
 ## Download
 Get the [latest release](https://github.com/Ducks33/vramfit-releases/releases/latest).
-- **Linux:** unpack `vramfit-<version>.tar.gz` and run `./run.sh`. It needs Python 3.10+, PySide6 and an NVIDIA driver.
-  An AppImage, AUR package and Windows installer are coming.
+- **Linux (any distro):** download `VRAMFit-<version>-x86_64.AppImage`, make it executable
+  (`chmod +x VRAMFit-*.AppImage` or right-click → Properties → Executable) and double-click it. Nothing else to install.
+  NVIDIA driver recommended; VRAM Fit uses your llama.cpp build or downloads the official one.
+- **Source build:** `vramfit-<version>.tar.gz`, then `./run.sh` (needs Python 3.10+, PySide6, cryptography, psutil).
+- **Windows 10/11:** coming soon, along with an AUR package.
 - **Updates are one click.** VRAM Fit checks this feed once a day and shows a banner with an **Update** button.
   Every update is Ed25519-signed and verified before it is installed, and the previous version is kept as a backup.
 
@@ -27,6 +30,10 @@ Get the [latest release](https://github.com/Ducks33/vramfit-releases/releases/la
 
 <a id="buy-pro"></a>
 ### Buy Pro
-The online store is opening soon. Until then, start the 30-day trial in the app (Settings, then Edition).
+- **[Buy on Gumroad](https://ducks33software.gumroad.com/l/vramfit)**
+- [Buy on itch.io](https://ducks33-software.itch.io/vram-fit)
+
+Your license key arrives by email from Ducks33 Software within 24 hours. Paste it into Settings & license.
+Questions: Ducks33-Support@proton.me
 
 VRAM Fit is © 2026 Ducks33 Software. This repository only hosts releases; the app is not open source.
